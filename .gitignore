@@ -1,0 +1,46 @@
+
+cat > .gitignore <<'EOF'
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+
+# Power BI temporary and recovery files
+*.pbix.autorecover
+*.pbit.autorecover
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private project datasets
+data/raw/
+data/cleaned/
+
+# Local KPI backup
+reports/nexatel_kpi_summary_backup.csv

@@ -1,0 +1,11 @@
+KPI_ID,KPI_Name,Value,Unit
+1,Customer Churn Rate,18.45,%
+2,Customer Retention Rate,81.55,%
+3,Average Monthly Revenue Per Billed Customer (ARPU),1284.1,INR
+4,Customer Lifetime Value (Historical Revenue Proxy),16828.45,INR
+5,Revenue Associated with Churned Customers,18682650.26,INR
+6,Monthly Recurring Revenue,14920323.0,INR
+7,First Contact Resolution Rate,40.41,%
+8,Average Resolution Time,16.04,Hours
+9,Contract Renewal Rate,80.1,%
+10,Average Customer Tenure,84.72,Months
